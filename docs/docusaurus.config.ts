@@ -101,8 +101,8 @@ const config: Config = {
               href: "https://github.com/cshum/imagorvideo",
             },
             {
-              label: "imagorface",
-              href: "https://github.com/cshum/imagorface",
+              label: "imagorvision",
+              href: "https://github.com/cshum/imagorvision",
             },
           ],
         },
@@ -159,8 +159,8 @@ const config: Config = {
               href: "https://github.com/cshum/imagorvideo",
             },
             {
-              label: "imagorface",
-              href: "https://github.com/cshum/imagorface",
+              label: "imagorvision",
+              href: "https://github.com/cshum/imagorvision",
             },
           ],
         },
